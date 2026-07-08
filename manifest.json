@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "VidMark",
+  "version": "1.0.0",
+  "description": "Save the current timestamp of an HTML5 video and resume it later.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "VidMark"
+  },
+  "permissions": ["storage", "activeTab", "tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+    "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

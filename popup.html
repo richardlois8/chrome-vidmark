@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>VidMark</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>VidMark</h1>
+  </header>
+
+  <main>
+    <section id="current-video">
+      <div id="video-loading" class="state-message">Checking page for video…</div>
+
+      <div id="video-found" class="hidden">
+        <div class="video-card">
+          <img id="video-favicon" class="favicon" alt="" />
+          <div class="video-meta">
+            <div id="video-title" class="video-title"></div>
+            <div id="video-progress" class="video-progress"></div>
+          </div>
+        </div>
+        <button id="save-btn" class="primary-btn">Save Progress</button>
+        <div id="save-confirm" class="save-confirm hidden">Saved!</div>
+      </div>
+
+      <div id="video-not-found" class="state-message hidden">No HTML5 video found.</div>
+    </section>
+
+    <section id="continue-watching">
+      <h2>Continue Watching</h2>
+      <ul id="watch-list"></ul>
+      <div id="empty-list" class="state-message hidden">No saved videos yet.</div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
